@@ -1,0 +1,28 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor / Local Environment
+.vscode/
+.idea/
+.env
+.env.*
+
+# Devbox Home Directory Exclusions (not part of project)
+/.android/
+/.bash_logout
+/.bashrc
+/.cache/
+/.gemini/
+/.gradle/
+/.local/
+/.npm/
+/.profile
+/upload/
